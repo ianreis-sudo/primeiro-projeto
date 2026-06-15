@@ -18,6 +18,18 @@ img{
 }
 .imghtml{
     width: 10%;
-    margin-left: 100px;
+    margin-left: 10px;
     border: 10px groove rgb(117, 57, 0);
+}
+.img_cabecalho{
+    height: 60px;
+    width: 60px;
+    transition: 0.3s;
+}
+.img_cabecalho:hover{
+    opacity: 0.8;
+}
+header{
+    display:flex;
+    beckground-color: rgb(225,251,0);
 }
